@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Font Finder",
+  "version": "1.0.0",
+  "description": "Detect the computed font and typography of selected webpage text.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Font Finder",
+    "default_popup": "popup.html"
+  }
+}
