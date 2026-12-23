@@ -1,11 +1,23 @@
 {
   "manifest_version": 3,
-  "name": "Font Finder",
-  "version": "1.0.0",
-  "description": "Detect the computed font and typography of selected webpage text.",
-  "permissions": ["activeTab", "scripting"],
+  "name": "فونت‌یاب",
+  "version": "1.1.0",
+  "description": "فونت و مشخصات نوشتاری متن انتخاب‌شده در صفحهٔ وب را نشان می‌دهد، از جمله فونت‌های فارسی. چیزی به جایی فرستاده نمی‌شود.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
   "action": {
-    "default_title": "Font Finder",
-    "default_popup": "popup.html"
+    "default_title": "فونت‌یاب",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
   }
 }
