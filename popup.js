@@ -55,6 +55,11 @@ async function detectSelectedFonts() {
             continue;
           }
 
+          if (node.parentElement.closest("script, style, noscript, template")) continue;
+          const from = node === range.startContainer ? range.startOffset : 0;
+          const to = node === range.endContainer ? range.endOffset : node.length;
+          if (!node.data.slice(from, to).trim()) continue; // blanks between blocks are not text you selected
+
           const style = window.getComputedStyle(node.parentElement);
           const font = {
             family: style.fontFamily,
@@ -121,7 +126,7 @@ async function detectSelectedFonts() {
     results.hidden = false;
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
-    status.textContent = /showing error page|Cannot access (?:contents of|a chrome:\/\/)/i.test(message)
+    status.textContent = /showing error page|Cannot access (?:contents of|a \w+:\/\/)|cannot be scripted/i.test(message)
       ? "این صفحه از صفحه‌های داخلی مرورگر است. متنی را در یک صفحهٔ وب معمولی انتخاب کنید."
       : message || "بررسی این صفحه ممکن نشد.";
     status.classList.add("error");

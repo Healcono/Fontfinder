@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "Font Finder"
+  },
+  "shortName": {
+    "message": "Font Finder"
+  },
+  "description": {
+    "message": "See the font name, size and weight of any selected text, Persian fonts included. Nothing is sent anywhere. By Café Healcono."
+  }
+}
